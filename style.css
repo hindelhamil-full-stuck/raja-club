@@ -1,0 +1,42 @@
+h1{
+    color: brown;
+    font-size: 80PX;
+    
+}
+
+  #P1{
+    color: black;
+    margin: 5px;
+    padding: 15px;
+    border: 4px solid hotpink;
+    border-left: 4px solid green;
+    border-right: 4px solid;
+    
+  }
+  #P2{
+    color: blue;
+    display:flow-root;
+  }
+  #P3{
+    color: darkgreen;
+    overflow: hidden;
+  }
+  #P4{
+    color: purple;
+    background-size: cover;
+    width: 300PX;
+    height: 200PX;
+    position:relative;
+    
+    
+    
+  }
+ #d1{
+    border: solid 1px rgb(228, 70, 70);
+    padding: 5%;
+    margin:auto;
+  }
+ #d2{
+
+  }
+  
